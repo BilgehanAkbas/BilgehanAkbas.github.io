@@ -4,12 +4,12 @@ tr:{
  hero_hi:"Merhaba, Ben",hero_university:"Gazi Üniversitesi 3. Sınıf Bilgisayar Mühendisliği Öğrencisi",
  hero_bio:"Bilgisayar mühendisliği okurken tek bir alana sıkışmak istemiyorum. Siber güvenlik, yapay zekâ ve donanım tarafında projeler geliştiriyorum. Yeni bir şey öğrenirken en sevdiğim kısım, onu gerçekten çalışan bir şeye dönüştürmek.",
  cv_download:"CV İndir",about_title:"Hakkımda",
- about_text1:"Gazi Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Gazi Yapay Zekâ Topluluğu'nda Başkan Yardımcısı olarak Ar-Ge, T-Talk ve Kariyer Günleri ekiplerini yönetiyorum.",
+ about_text1:"Gazi Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Gazi Yapay Zekâ Topluluğu'nda Başkan Yardımcısı olarak Ar-Ge, Tea Talk ve Kariyer Günleri ekiplerini yönetiyorum.",
  about_text2:"İlgi alanlarım siber güvenlik ve yapay zekâ. Akbank Siber Güvenlik Analistliği eğitimini tamamladım, LLM uygulamaları için güvenlik katmanı geliştirdiğim LLMBastion projesi üzerinde çalışıyorum. Boş zamanlarımda uzay teknolojilerini takip eder, kahveyle uğraşır, strateji oyunları oynarım. Staj ve değişim programlarıyla farklı ekiplerde deneyim kazanmak istiyorum.",
  skills_title:"Yetenekler & Teknolojiler",skill_mid:"Orta",skill_beginner:"Başlangıç",skills_langs:"Diller",skills_systems:"Sistem ve ağ",skills_hardware:"Donanım",
  projects_kicker:"Öne Çıkan Projeler",projects_title:"Az ama arkasında durduğum işler.",projects_desc:"Ana sayfada şu an en çok arkasında durduğum iki projeyi gösteriyorum. Diğer yaptıklarımı da proje arşivinde topladım.",
  llm_desc:"LLM kullanan uygulamalar için geliştirdiğim güvenlik katmanı. Prompt injection denemelerini kontrol ediyor, modelden dönen hassas verileri tarıyor ve yapılan işlemleri kayıt altına alıyor.",
- esp_desc:"ESP32-WROOM-32U ile sensör verisini okuyup işleyen ve ağ üzerinden aktarabilen bir sistem üzerinde çalışıyorum. Donanım ve ağ tarafını birlikte öğrenmek için geliştirdiğim proje.",project_view:"Projeyi incele",all_projects:"Tüm projeleri görüntüle",
+ esp_desc:"ESP32 ile sensör verisini okuyup işleyen ve ağ üzerinden aktarabilen bir sistem üzerinde çalışıyorum. Donanım ve ağ tarafını birlikte öğrenmek için geliştirdiğim proje.",project_view:"Projeyi incele",all_projects:"Tüm projeleri görüntüle",
  career_kicker:"Kariyer & Eğitim",career_title:"Deneyim & Eğitim",exp_title:"Deneyim",exp_gazi_title:"Gazi Üniversitesi Yapay Zekâ Topluluğu",exp_vice:"Başkan Yardımcısı",exp_vice_date:"Ağu 2026 - Devam ediyor",exp_comm:"İletişim Komitesi Başkanı",exp_comm_officer:"İletişim Sorumlusu",exp_akbank:"Siber Güvenlik Analisti Eğitim Programı",exp_ai:"Yapay Zeka Uygulamaları Geliştirme",
  vol_title:"Gönüllülük",vol_active:"Aktif Gönüllü",edu_title:"Eğitim",edu_bs:"Lisans Derecesi, Bilgisayar Mühendisliği",edu_hs:"Lise Diploması",gpa_info:"Genel Not Ortalaması: 3.30 / 4.00",
  certs_kicker:"Sertifikalar",certs_title:"Sertifikalar & Eğitimler",certs_desc:"Tamamladığım profesyonel eğitim programları ve yetkinlik belgeleri.",cert_python:"Python Programlama Dili",cert_ml:"Makine Öğrenmesi",cert_ml_python:"Python ile Makine Öğrenmesi Uygulamaları",cert_deep:"Derin Öğrenmeye Giriş",cert_security:"Siber Güvenliğe Giriş",
@@ -23,12 +23,12 @@ en:{
  hero_hi:"Hello, I'm",hero_university:"Gazi University 3rd Year Computer Engineering Student",
  hero_bio:"I don't want to be confined to a single field while studying computer engineering. I build projects in cybersecurity, artificial intelligence and hardware. My favorite part of learning something new is turning it into something that actually works.",
  cv_download:"Download CV",about_title:"About Me",
- about_text1:"I'm a 3rd year Computer Engineering student at Gazi University. As Vice President of the Gazi AI Community, I lead the R&D, T-Talk and Career Days teams.",
+ about_text1:"I'm a 3rd year Computer Engineering student at Gazi University. As Vice President of the Gazi AI Community, I lead the R&D, Tea Talk and Career Days teams.",
  about_text2:"My interests are cybersecurity and artificial intelligence. I completed Akbank's Cyber Security Analyst program and I'm working on LLMBastion, a security layer I'm building for LLM applications. In my free time I follow space technology, tinker with coffee and play strategy games. I'm looking for internships and exchange programs to gain experience in different teams.",
  skills_title:"Skills & Technologies",skill_mid:"Intermediate",skill_beginner:"Beginner",skills_langs:"Languages",skills_systems:"Systems & networking",skills_hardware:"Hardware",
  projects_kicker:"Featured Projects",projects_title:"A focused selection of work I stand behind.",projects_desc:"The homepage highlights the two projects that best represent me technically. Other work remains in the project archive.",
  llm_desc:"A Turkish-English LLM security gateway for prompt-injection detection and sensitive-output protection, combining RuleGuard, SemanticGuard v2, DataGuard v2, audit and rate limiting in an API-first architecture.",
- esp_desc:"An edge-device architecture around ESP32-WROOM-32U and external antenna support for reading, processing and transmitting sensor data over a network.",project_view:"View project",all_projects:"View all projects",
+ esp_desc:"An edge-device architecture around ESP32 and external antenna support for reading, processing and transmitting sensor data over a network.",project_view:"View project",all_projects:"View all projects",
  career_kicker:"Career & Education",career_title:"Experience & Education",exp_title:"Experience",exp_gazi_title:"Gazi University AI Community",exp_vice:"Vice President",exp_vice_date:"Aug 2026 - Present",exp_comm:"Head of Communication Committee",exp_comm_officer:"Communication Officer",exp_akbank:"Cyber Security Analyst Training Program",exp_ai:"AI Application Development",
  vol_title:"Volunteering",vol_active:"Active Volunteer",edu_title:"Education",edu_bs:"Bachelor's Degree, Computer Engineering",edu_hs:"High School Diploma",gpa_info:"GPA: 3.30 / 4.00",
  certs_kicker:"Certificates",certs_title:"Certificates & Training",certs_desc:"Professional training programs and competency certificates I have completed.",cert_python:"Python Programming Language",cert_ml:"Machine Learning",cert_ml_python:"Machine Learning Applications with Python",cert_deep:"Introduction to Deep Learning",cert_security:"Introduction to Cybersecurity",
@@ -71,8 +71,11 @@ let typingPhrases=LANG[currentLang].typing,phraseIndex=0,charIndex=0,deleting=fa
 function typeLoop(){if(!typedEl)return;const p=typingPhrases[phraseIndex];charIndex+=deleting?-1:1;typedEl.textContent=p.slice(0,charIndex);let d=deleting?42:85;if(!deleting&&charIndex===p.length){deleting=true;d=1450}else if(deleting&&charIndex===0){deleting=false;phraseIndex=(phraseIndex+1)%typingPhrases.length;d=300}setTimeout(typeLoop,d)}
 
 const chatFloatWrap=document.getElementById("chatFloatWrap"),chatWindow=document.getElementById("chatWindow"),chatMinimizedBar=document.getElementById("chatMinimizedBar"),chatMinimize=document.getElementById("chatMinimize"),chatMessages=document.getElementById("chatMessages"),chatInput=document.getElementById("chatInput"),chatQuickReplies=document.getElementById("chatQuickReplies");
-let conversation=[],quickQuestions=LANG[currentLang].quick;
-let lastUserMessage="",lastUserMessageAt=0,repeatCount=0,lastSendAt=0;
+let quickQuestions=LANG[currentLang].quick;
+let conversation=[],busy=false,lastSendAt=0,lastText="",lastTextAt=0;
+const CHAT_API="https://kisiselai.bilgehanakbas0.workers.dev/";
+// The worker answers with this canned sentence when the model returns nothing; treat it as a failure so the FAQ answers instead.
+const WORKER_GAVE_UP=/cevap veremedim/i;
 const normalizeChatText=(value)=>value.toLocaleLowerCase(currentLang==="tr"?"tr-TR":"en-US").replace(/\s+/g," ").trim();
 const isLowSignalSpam=(value)=>{
   const compact=value.replace(/\s+/g,"");
@@ -80,75 +83,63 @@ const isLowSignalSpam=(value)=>{
   if(/^(.{1,3})\1{3,}$/u.test(compact)) return true;
   return false;
 };
-function addMessage(role,text){const b=document.createElement("div");b.className="msg "+role;b.textContent=text;chatMessages.appendChild(b);chatMessages.scrollTop=chatMessages.scrollHeight}
+function addMessage(role,text){const b=document.createElement("div");b.className="msg "+role;b.textContent=text;chatMessages.appendChild(b);chatMessages.scrollTop=chatMessages.scrollHeight;return b}
 function renderQuickReplies(){chatQuickReplies.innerHTML="";quickQuestions.forEach(q=>{const b=document.createElement("button");b.textContent=q;b.onclick=()=>sendMessage(q);chatQuickReplies.appendChild(b)})}
 function startConversation(){conversation=[];chatMessages.innerHTML="";addMessage("assistant",LANG[currentLang].chat_greet);renderQuickReplies()}
+async function askWorker(){
+  const ctrl=new AbortController();
+  const timer=setTimeout(()=>ctrl.abort(),20000);
+  try{
+    const res=await fetch(CHAT_API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:conversation}),signal:ctrl.signal});
+    const data=await res.json();
+    return res.ok&&data.reply&&!WORKER_GAVE_UP.test(data.reply)?data.reply:null;
+  }catch(err){
+    return null;
+  }finally{
+    clearTimeout(timer);
+  }
+}
 async function sendMessage(text){
   text=(text||"").trim();
-  if(!text)return;
-
+  if(!text||busy)return;
   const now=Date.now();
-  const normalized=normalizeChatText(text);
-
   if(now-lastSendAt<700){
     addMessage("assistant",currentLang==="tr"
       ?"Bir saniye 😄 Mesajları biraz daha yavaş gönderirsen daha sağlıklı cevap verebilirim."
       :"One second 😄 Send messages a little slower so I can respond properly.");
     return;
   }
-
+  lastSendAt=now;
+  const normalized=normalizeChatText(text);
+  const repeated=normalized===lastText&&now-lastTextAt<15000;
+  lastText=normalized;lastTextAt=now;
+  addMessage("user",text);
+  chatInput.value="";
+  chatQuickReplies.innerHTML="";
   if(isLowSignalSpam(normalized)){
-    addMessage("user",text);
-    chatInput.value="";
     addMessage("assistant",currentLang==="tr"
       ?"Mesajı gördüm 😄 Bana projelerim, deneyimlerim ya da kullandığım teknolojilerle ilgili bir şey sorabilirsin."
       :"I saw your message 😄 You can ask me about my projects, experience or the technologies I use.");
-    lastSendAt=now;
+    renderQuickReplies();
     return;
   }
-
-  if(normalized===lastUserMessage && now-lastUserMessageAt<15000){
-    repeatCount++;
-    lastUserMessageAt=now;
-    addMessage("user",text);
-    chatInput.value="";
-    addMessage("assistant",currentLang==="tr"
-      ?(repeatCount===1
-        ?"Aynı mesajı tekrar gördüm 😄 Başka bir şey sorarsan oradan devam edelim."
-        :"Bunu tekrar backend'e göndermiyorum 🙂 Farklı bir soru yazabilirsin.")
-      :(repeatCount===1
-        ?"I saw the same message again 😄 Ask something else and we can continue from there."
-        :"I won't send the same message to the backend again 🙂 Try a different question."));
-    return;
-  }
-
-  lastUserMessage=normalized;
-  lastUserMessageAt=now;
-  repeatCount=0;
-  lastSendAt=now;
-
-  addMessage("user",text);
-  conversation.push({role:"user",content:text});
-  conversation=conversation.slice(-10);
-  chatInput.value="";
-  chatQuickReplies.innerHTML="";
-
-  try{
-    const res=await fetch("https://kisiselai.bilgehanakbas0.workers.dev/",{
-      method:"POST",
-      headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({messages:conversation})
-    });
-    const data=await res.json();
-    const reply=data.reply||LANG[currentLang].conn_error+(data.error||"");
-    addMessage("assistant",reply);
-    if(data.reply){
-      conversation.push({role:"assistant",content:data.reply});
+  // The AI worker answers first. If it is down, slow or the question repeats, the built-in FAQ answers instead.
+  let reply=null;
+  if(!repeated){
+    busy=true;
+    conversation.push({role:"user",content:text});
+    conversation=conversation.slice(-10);
+    const pending=addMessage("assistant","…");
+    reply=await askWorker();
+    pending.remove();
+    busy=false;
+    if(reply){
+      conversation.push({role:"assistant",content:reply});
       conversation=conversation.slice(-10);
     }
-  }catch(err){
-    addMessage("assistant",LANG[currentLang].conn_error+err.message);
   }
+  addMessage("assistant",reply||answerFaq(text,currentLang));
+  renderQuickReplies();
 }
 function setChatOpen(open){
   chatWindow?.classList.toggle("hidden",!open);
