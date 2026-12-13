@@ -2,7 +2,7 @@ const LANG={
 tr:{
  nav_about:"Hakkımda",nav_projects:"Projeler",nav_career:"Kariyer",nav_certs:"Sertifikalar",nav_contact:"Bana Ulaşın",
  hero_hi:"Merhaba, Ben",hero_university:"Gazi Üniversitesi 3. Sınıf Bilgisayar Mühendisliği Öğrencisi",
- hero_bio:"Bilgisayar mühendisliği okurken tek bir alana sıkışmak istemiyorum. Siber güvenlik, yapay zekâ ve görüntü işleme tarafında projeler geliştiriyorum; fırsat buldukça ESP32 gibi donanım tarafına da dokunuyorum. Yeni bir şey öğrenirken en sevdiğim kısım, onu gerçekten çalışan bir şeye dönüştürmek.",
+ hero_bio:"Bilgisayar mühendisliği okurken tek bir alana sıkışmak istemiyorum. Siber güvenlik, yapay zekâ ve donanım tarafında projeler geliştiriyorum. Yeni bir şey öğrenirken en sevdiğim kısım, onu gerçekten çalışan bir şeye dönüştürmek.",
  cv_download:"CV İndir",about_title:"Hakkımda",
  about_text1:"Gazi Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Gazi Yapay Zekâ Topluluğu'nda Başkan Yardımcısı olarak Ar-Ge, T-Talk ve Kariyer Günleri ekiplerini yönetiyorum.",
  about_text2:"İlgi alanlarım siber güvenlik ve yapay zekâ. Akbank Siber Güvenlik Analistliği eğitimini tamamladım, LLM uygulamaları için güvenlik katmanı geliştirdiğim LLMBastion projesi üzerinde çalışıyorum. Boş zamanlarımda uzay teknolojilerini takip eder, kahveyle uğraşır, strateji oyunları oynarım. Staj ve değişim programlarıyla farklı ekiplerde deneyim kazanmak istiyorum.",
@@ -21,7 +21,7 @@ tr:{
 en:{
  nav_about:"About",nav_projects:"Projects",nav_career:"Career",nav_certs:"Certificates",nav_contact:"Contact Me",
  hero_hi:"Hello, I'm",hero_university:"Gazi University 3rd Year Computer Engineering Student",
- hero_bio:"I enjoy thinking about software and hardware together. I work on cybersecurity and networking while also developing projects around AI and computer vision. I occasionally work with ESP32 so I keep learning the hardware side as well.",
+ hero_bio:"I don't want to be confined to a single field while studying computer engineering. I build projects in cybersecurity, artificial intelligence and hardware. My favorite part of learning something new is turning it into something that actually works.",
  cv_download:"Download CV",about_title:"About Me",
  about_text1:"I'm a 3rd year Computer Engineering student at Gazi University. As Vice President of the Gazi AI Community, I lead the R&D, T-Talk and Career Days teams.",
  about_text2:"My interests are cybersecurity and artificial intelligence. I completed Akbank's Cyber Security Analyst program and I'm working on LLMBastion, a security layer I'm building for LLM applications. In my free time I follow space technology, tinker with coffee and play strategy games. I'm looking for internships and exchange programs to gain experience in different teams.",
@@ -179,7 +179,7 @@ if(window.visualViewport){
 }
 
 
-/* V4 navigation feedback + scroll utilities */
+/* scroll utilities */
 const scrollProgressBar=document.getElementById("scrollProgressBar");
 const backToTop=document.getElementById("backToTop");
 const navSectionLinks=[...document.querySelectorAll('.nav-links a[href^="#"]:not(.nav-cta)')];

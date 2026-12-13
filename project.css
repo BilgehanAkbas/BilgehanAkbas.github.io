@@ -27,10 +27,6 @@ article .panel>:not(h2){grid-column:2;min-width:0}
 .panel p,.panel li{color:var(--muted);line-height:1.75}
 .panel strong{color:var(--text);font-weight:600}
 .panel ul{margin:0;padding-left:18px;display:grid;gap:10px}
-.figure{margin:6px 0 0;border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;background:var(--surface)}
-.figure:empty{display:none}
-.figure img{display:block;width:100%;height:auto}
-.figure figcaption{padding:10px 14px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
 
 /* Sidebar */
 .aside{position:sticky;top:96px;align-self:start}
