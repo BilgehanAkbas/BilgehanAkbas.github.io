@@ -4,9 +4,9 @@ tr:{
  hero_hi:"Merhaba, Ben",hero_university:"Gazi Üniversitesi 3. Sınıf Bilgisayar Mühendisliği Öğrencisi",
  hero_bio:"Bilgisayar mühendisliği okurken tek bir alana sıkışmak istemiyorum. Siber güvenlik, yapay zekâ ve görüntü işleme tarafında projeler geliştiriyorum; fırsat buldukça ESP32 gibi donanım tarafına da dokunuyorum. Yeni bir şey öğrenirken en sevdiğim kısım, onu gerçekten çalışan bir şeye dönüştürmek.",
  cv_download:"CV İndir",about_title:"Hakkımda",
- about_text1:"Gazi Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Akbank Siber Güvenlik Analistliği eğitimini tamamladım. Aynı zamanda Gazi Üniversitesi Yapay Zekâ Topluluğu'nda Başkan Yardımcısı olarak etkinlik, iletişim ve topluluk çalışmalarında aktif rol alıyorum.",
- about_text2:"Teknik tarafta özellikle siber güvenlik, yapay zekâ ve görüntü işleme ilgimi çekiyor. Bunun dışında uzay teknolojilerini takip etmeyi, kahveyle uğraşmayı ve strateji oyunlarını seviyorum. Önümüzdeki dönemde staj ve değişim programlarıyla farklı ekiplerde çalışma deneyimi kazanmak istiyorum.",
- skills_title:"Yetenekler & Teknolojiler",skill_mid:"Orta",skill_beginner:"Başlangıç",
+ about_text1:"Gazi Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Gazi Yapay Zekâ Topluluğu'nda Başkan Yardımcısı olarak Ar-Ge, T-Talk ve Kariyer Günleri ekiplerini yönetiyorum.",
+ about_text2:"İlgi alanlarım siber güvenlik ve yapay zekâ. Akbank Siber Güvenlik Analistliği eğitimini tamamladım, LLM uygulamaları için güvenlik katmanı geliştirdiğim LLMBastion projesi üzerinde çalışıyorum. Boş zamanlarımda uzay teknolojilerini takip eder, kahveyle uğraşır, strateji oyunları oynarım. Staj ve değişim programlarıyla farklı ekiplerde deneyim kazanmak istiyorum.",
+ skills_title:"Yetenekler & Teknolojiler",skill_mid:"Orta",skill_beginner:"Başlangıç",skills_langs:"Diller",skills_systems:"Sistem ve ağ",skills_hardware:"Donanım",
  projects_kicker:"Öne Çıkan Projeler",projects_title:"Az ama arkasında durduğum işler.",projects_desc:"Ana sayfada şu an en çok arkasında durduğum iki projeyi gösteriyorum. Diğer yaptıklarımı da proje arşivinde topladım.",
  llm_desc:"LLM kullanan uygulamalar için geliştirdiğim güvenlik katmanı. Prompt injection denemelerini kontrol ediyor, modelden dönen hassas verileri tarıyor ve yapılan işlemleri kayıt altına alıyor.",
  esp_desc:"ESP32-WROOM-32U ile sensör verisini okuyup işleyen ve ağ üzerinden aktarabilen bir sistem üzerinde çalışıyorum. Donanım ve ağ tarafını birlikte öğrenmek için geliştirdiğim proje.",project_view:"Projeyi incele",all_projects:"Tüm projeleri görüntüle",
@@ -23,9 +23,9 @@ en:{
  hero_hi:"Hello, I'm",hero_university:"Gazi University 3rd Year Computer Engineering Student",
  hero_bio:"I enjoy thinking about software and hardware together. I work on cybersecurity and networking while also developing projects around AI and computer vision. I occasionally work with ESP32 so I keep learning the hardware side as well.",
  cv_download:"Download CV",about_title:"About Me",
- about_text1:"As a 3rd year Computer Engineering student, I continue my academic and practical journey. I completed Akbank's Cyber Security Analyst training and strengthened my defensive security perspective. I also coordinate technology-focused activities as Vice President of the AI Community at my university.",
- about_text2:"Away from the computer, you'll likely find me brewing coffee, following space technology and launch platforms, or studying tactical game strategies. My goal is to expand my technical perspective internationally through internships or study mobility.",
- skills_title:"Skills & Technologies",skill_mid:"Intermediate",skill_beginner:"Beginner",
+ about_text1:"I'm a 3rd year Computer Engineering student at Gazi University. As Vice President of the Gazi AI Community, I lead the R&D, T-Talk and Career Days teams.",
+ about_text2:"My interests are cybersecurity and artificial intelligence. I completed Akbank's Cyber Security Analyst program and I'm working on LLMBastion, a security layer I'm building for LLM applications. In my free time I follow space technology, tinker with coffee and play strategy games. I'm looking for internships and exchange programs to gain experience in different teams.",
+ skills_title:"Skills & Technologies",skill_mid:"Intermediate",skill_beginner:"Beginner",skills_langs:"Languages",skills_systems:"Systems & networking",skills_hardware:"Hardware",
  projects_kicker:"Featured Projects",projects_title:"A focused selection of work I stand behind.",projects_desc:"The homepage highlights the two projects that best represent me technically. Other work remains in the project archive.",
  llm_desc:"A Turkish-English LLM security gateway for prompt-injection detection and sensitive-output protection, combining RuleGuard, SemanticGuard v2, DataGuard v2, audit and rate limiting in an API-first architecture.",
  esp_desc:"An edge-device architecture around ESP32-WROOM-32U and external antenna support for reading, processing and transmitting sensor data over a network.",project_view:"View project",all_projects:"View all projects",
@@ -66,7 +66,6 @@ menu?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
 }));
 
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");obs.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll(".reveal").forEach(el=>obs.observe(el));
-const skillObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.style.width=e.target.dataset.width+"%";skillObs.unobserve(e.target)}}),{threshold:.35});document.querySelectorAll(".skill-bar").forEach(el=>skillObs.observe(el));
 
 let typingPhrases=LANG[currentLang].typing,phraseIndex=0,charIndex=0,deleting=false;const typedEl=document.getElementById("typedText");
 function typeLoop(){if(!typedEl)return;const p=typingPhrases[phraseIndex];charIndex+=deleting?-1:1;typedEl.textContent=p.slice(0,charIndex);let d=deleting?42:85;if(!deleting&&charIndex===p.length){deleting=true;d=1450}else if(deleting&&charIndex===0){deleting=false;phraseIndex=(phraseIndex+1)%typingPhrases.length;d=300}setTimeout(typeLoop,d)}
@@ -229,34 +228,3 @@ document.addEventListener("click",(e)=>{
 
 applyLang(currentLang);typeLoop();startConversation();
 
-
-/* V12: definitive chat launcher motion.
-   Uses requestAnimationFrame so CSS cascade / !important / reduced-motion
-   settings cannot cancel the requested movement. */
-(function startChatLauncherFloat(){
-  const wrap=document.getElementById("chatFloatWrap");
-  if(!wrap) return;
-
-  let paused=false;
-  let start=performance.now();
-  const amplitude=6;       // px
-  const period=2800;       // ms, slow/subtle
-
-  wrap.addEventListener("mouseenter",()=>paused=true);
-  wrap.addEventListener("mouseleave",()=>{
-    paused=false;
-    start=performance.now();
-  });
-
-  function frame(now){
-    if(!paused && wrap.style.display!=="none"){
-      const phase=((now-start)%period)/period;
-      const y=-Math.sin(phase*Math.PI*2)*amplitude;
-      wrap.style.transform=`translate3d(0,${y.toFixed(2)}px,0)`;
-    }else if(paused){
-      wrap.style.transform="translate3d(0,0,0)";
-    }
-    requestAnimationFrame(frame);
-  }
-  requestAnimationFrame(frame);
-})();
